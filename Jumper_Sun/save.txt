@@ -1,0 +1,3 @@
+best_meters=533
+coins=49
+wins=0
